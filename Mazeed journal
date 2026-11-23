@@ -1,3 +1,48 @@
 Good morning 
 this is a journey of how i am about to be become a software dev.
 So this would be day 1 and day 1 starts with HTML.
+So we have an assignment where we told to create a website for a restaurant named "come again"
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Come Again </title>
+</head> 
+<body
+    1> Come Again Restaurant</h1>
+    <p> <a href="www.google.com">welcome to come again restaurant. You Will Surely Come AGAIN </p></a>
+    <section id="Food">
+        <h2> Our Menu </h2>
+        <h3><a href="Come.html">Rice</a></h3>
+    <ol>
+               <section id="Swallow">
+                <p> choose your preferred soup <a href="#soups"> soups</a></p>
+                <li> Swallow</li>
+                <ul>
+                    <li>Amala</li>
+                <li>Eba</li>
+            <li> Semo</li>
+            <li> Fufu</li>
+            <li> Pounded yam</li>
+            </ul>   
+        </section>
+
+            </ul>   
+            </section> 
+
+<ol>
+    <section id="Snacks">
+                <li> Snacks</li>
+                <ul>
+                    <li>fishroll</li>
+                     <li>eggroll</li>
+                    <li> meatpie</li>
+            </ul>   
+        </section>
+</ol>
+    </selection>
+
+
+
+</body>
+</html>
+.</html>
