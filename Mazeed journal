@@ -52,3 +52,63 @@ Missed a class because of light disruption but now it is fixed, and now we are w
 so, it consists of various tags and all.  i'd be working on that for today.
 
 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Aurora Tables</title>
+        </head>
+        <body> 
+    
+                  <table border="1" cellpadding="10" cellspacing="0">
+                    <caption>Weekly schedule for web development</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col"> Day</th>
+                            <th scope="col"> Time</th>
+                            <th scope="col"> Topic</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td> Monday</td>
+                        <td> 9:00 AM</td>
+                        <td rowspan="2"> HTML Basics</td>
+                    </tr>
+
+                    <tr> 
+                        <td> Tuesday</td>
+                        <td> 10:00 AM</td>      
+                
+                    </tr>
+
+                    <tr>
+                        <td> Wednesday</td>
+                        <td> 11:00 AM</td>
+                        <td> JavaScript Basics</td>
+                    </tr>
+
+                    <tr> 
+                        <td> Thursday</td>
+                        <td> 1:00 PM</td>
+                        <td> React Basics</td>
+                    </tr>
+                    </tbody>
+                    <tfoot> 
+                        <tr>
+                              <td colspan="3">Note: Schedule is subject to change based on project</td>
+                        </tr>
+                    
+                  </table>
+        
+            
+        </body>
+
+        </html>
+.html
+
+
+
+
+
+        
+
